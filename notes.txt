@@ -6,3 +6,5 @@ Il couvre quatre partie:
   -La vérification de l’état du dépôt avec git status.
   -l'Ajout du fichier notes.txt à l’index, suivi d'un commit.
   -La modification du fichier et la consultation des différences avec git diff.
+
+l'exercice suivant portera sur l'historique et la navigation.
