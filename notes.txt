@@ -1,0 +1,8 @@
+L'exercice 2 est dédié au suivi des modifications.
+
+Il couvre quatre partie:
+
+  -La création d'un fichier notes.txt avec l'écriture de quelques lignes dedans.
+  -La vérification de l’état du dépôt avec git status.
+  -l'Ajout du fichier notes.txt à l’index, suivi d'un commit.
+  -La modification du fichier et la consultation des différences avec git diff.
